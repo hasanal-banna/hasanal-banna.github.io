@@ -220,8 +220,8 @@ main>.section-tint{background:var(--band)}
 .card p{margin:0;color:var(--muted);font-size:15px;line-height:1.6}
 .card .card-label{color:var(--accent);font-size:12.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;margin-bottom:10px}
 .card .card-label .badge{text-transform:none;letter-spacing:0}
-.card-link:hover{transform:translateY(-3px);border-color:#c9d5e0;box-shadow:0 16px 32px -18px rgba(16,24,40,.35);color:inherit}
-.card-link:hover h3{color:var(--accent)}
+.card:hover{transform:translateY(-3px);border-color:#c9d5e0;box-shadow:0 16px 32px -18px rgba(16,24,40,.35);color:inherit}
+.card:hover h3{color:var(--accent)}
 .card-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:auto;padding-top:18px;color:var(--muted);font-size:14px}
 .card-foot .badge{margin-left:0}
 .card p+.card-foot{margin-top:auto}
