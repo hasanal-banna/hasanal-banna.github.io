@@ -290,3 +290,8 @@ main>.section-tint:has(+.contact-band){background:#fff}
 .profile-icons a:hover,.profile-icons a:focus-visible{color:var(--accent);background:#e8eef4}
 @media (max-width:600px){.profile-icons{margin-left:-9px}}
 .hero-actions .button{min-height:40px;padding:0 16px;font-size:14px;display:inline-flex;align-items:center}
+.contact-band .email-big{font-size:18px}
+.contact-slim{padding:28px 0;border-top:1px solid var(--line)}
+.contact-slim p{margin:0;color:var(--muted);font-size:15px}
+.contact-slim a{color:var(--accent);font-weight:500;white-space:nowrap}
+.section.contact-slim{padding:24px 0}
