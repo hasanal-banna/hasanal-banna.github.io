@@ -295,3 +295,5 @@ main>.section-tint:has(+.contact-band){background:#fff}
 .contact-slim p{margin:0;color:var(--muted);font-size:15px}
 .contact-slim a{color:var(--accent);font-weight:500;white-space:nowrap}
 .section.contact-slim{padding:24px 0}
+@media(max-width:820px){.navlinks{flex-wrap:wrap;overflow:visible;-webkit-mask-image:none;mask-image:none;gap:2px 2px}.navlinks a:first-child{margin-left:-11px}}
+@media(max-width:820px){.navlinks{margin:0 -11px;padding:4px 0 8px}.navlinks a:first-child{margin-left:0}}
