@@ -284,3 +284,9 @@ main>.section-tint:has(+.contact-band){background:#fff}
   .card-foot{align-self:end}
 }
 .card-foot span{white-space:nowrap}
+
+.profile-icons{display:inline-flex;align-items:center;gap:4px;margin-left:4px}
+.profile-icons a{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;color:var(--muted);transition:color .2s,background-color .2s}
+.profile-icons a:hover,.profile-icons a:focus-visible{color:var(--accent);background:#e8eef4}
+@media (max-width:600px){.profile-icons{margin-left:-9px}}
+.hero-actions .button{min-height:40px;padding:0 16px;font-size:14px;display:inline-flex;align-items:center}
